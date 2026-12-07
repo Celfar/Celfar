@@ -20,7 +20,6 @@ Contact: https://celfar.com.ar
 | [Encargado](https://github.com/Celfar/encargado-showcase) | Rental management: buildings, units, contracts with indexed increases, payments and receipts | [encargado.com.ar](https://encargado.com.ar) |
 | [Fuerza Natural](https://github.com/Celfar/fuerza-natural-showcase) | Management system for a sourdough bakery (in development) | |
 | [AUREN](https://github.com/Celfar/auren-showcase) | T-shirt store with orders sent through WhatsApp, no server | [byauren.com.ar](https://byauren.com.ar) |
-| [Olidex](https://github.com/Celfar/olidex-showcase) | Installable fan app for a 9 year old: a sticker album filled by playing | [olidex.com.ar](https://olidex.com.ar) |
 | [Nordé](https://github.com/Celfar/norde-showcase) | Peso wallet for northeast Argentina, pilot with test money | |
 | [celfar.com.ar](https://github.com/Celfar/celfar-site-showcase) | Our own site, in Spanish and English | [celfar.com.ar](https://celfar.com.ar) |
 
@@ -30,6 +29,7 @@ Contact: https://celfar.com.ar
 |---|---|
 | [Ruta del Café](https://github.com/Celfar/Ruta-del-cafe) | Map, passport and QR check-ins for the Specialty Coffee Week in Resistencia. 1,759 accounts and 15 cafés in October 2026 |
 | [finance-council](https://github.com/Celfar/finance-council) | Claude Code skill that runs a business idea through 10 finance disciplines |
+| [Olidex](https://github.com/Celfar/olidex) | Installable Pokédex for a 9 year old: a sticker album filled by playing, typo-tolerant search, medals. Live at [olidex.com.ar](https://olidex.com.ar) |
 | [celfar-marcador](https://github.com/Celfar/celfar-marcador) | Local tool to mark screen changes by dragging elements in the browser |
 | [juacoin](https://github.com/Celfar/juacoin) | Educational blockchain: proof of work, P2P over WebSocket, UTXO and wallets. Coins have no value |
 | [arbibot](https://github.com/Celfar/arbibot) | Monitors USD, ARS and USDT spreads in Argentina and sends alerts. It never trades |
