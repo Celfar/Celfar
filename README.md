@@ -13,6 +13,7 @@ Contact: https://celfar.com.ar
 | Project | What it is | Live |
 |---|---|---|
 | [Distribuidora ZE](https://github.com/Celfar/distribuidora-ze-showcase) | Online store, wholesale portal and offline counter for a car and motorcycle parts distributor, all on one stock | [zedistribuciones.com.ar](https://zedistribuciones.com.ar) |
+| [YOLSEM Motos](https://github.com/Celfar/yolsem-motos-showcase) | Online store for a motorcycle accessories shop: retail prices, options per product and orders without an account | [yolsem.com.ar](https://yolsem.com.ar) |
 | [Kümmel](https://github.com/Celfar/kummel-showcase) | Desktop point of sale for a health food store: bulk items by weight, recipes, stock and customer accounts | |
 | [Simmons Café](https://github.com/Celfar/simmons-cafe-showcase) | Coffee catalog with orders, a loyalty club and a barista register for a specialty roaster | [simmonscafe.com.ar](https://simmonscafe.com.ar) |
 | [Simona](https://github.com/Celfar/simona-showcase) | Point of sale and management for a café, desktop app plus an online panel for the owner | |
